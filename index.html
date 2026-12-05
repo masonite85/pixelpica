@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PixelPica home</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;family=Special+Elite&amp;family=Patrick+Hand&amp;display=swap">
+<style>body{margin:0}a{color:#0B6A73}a:hover{color:#084E55}
+.rule{position:absolute;opacity:.13;filter:brightness(0) invert(1)}
+.ticks{position:absolute;top:0;bottom:0;left:-240px;right:-240px;background-repeat:repeat-x;background-image:repeating-linear-gradient(90deg,#06324A 0 4px,transparent 4px 120px),repeating-linear-gradient(90deg,#06324A 0 2px,transparent 2px 60px),repeating-linear-gradient(90deg,#06324A 0 2px,transparent 2px 12px);background-size:120px 100%,60px 66%,12px 36%;animation:drift 24s linear infinite}
+.ticks.back{animation-duration:36s;animation-direction:reverse}
+.vticks{position:absolute;left:0;right:0;top:-240px;bottom:-240px;background-repeat:repeat-y;background-image:repeating-linear-gradient(180deg,#06324A 0 4px,transparent 4px 120px),repeating-linear-gradient(180deg,#06324A 0 2px,transparent 2px 60px),repeating-linear-gradient(180deg,#06324A 0 2px,transparent 2px 12px);background-size:100% 120px,66% 60px,36% 12px;animation:rise 30s linear infinite}
+.sway{animation:sway 14s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(120px)}}
+@keyframes rise{to{transform:translateY(-120px)}}
+@keyframes sway{from{transform:rotate(-9deg)}to{transform:rotate(-5deg)}}
+@media (prefers-reduced-motion:reduce){.ticks,.vticks,.sway{animation:none}}
+.btn{transition:transform .15s ease,box-shadow .15s ease,filter .15s ease}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 20px rgba(6,50,74,.35);filter:brightness(1.12)}.btn:active{transform:translateY(0);box-shadow:0 3px 8px rgba(6,50,74,.3)}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover,.btn:active{transform:none}}</style>
+<style>@media (max-width:600px){h1{font-size:40px!important}}</style>
+</head>
+<body>
+<div style="font-family: Inter, sans-serif; color: #06324A; background: #FFF6E5; line-height: 1.55">
+
+<div style="position: sticky; top: 0; z-index: 20; background: #FFFFFF; box-shadow: 0 2px 14px rgba(6,50,74,0.12)">
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; max-width: 1120px; margin: 0 auto; padding: 12px 24px">
+  <a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #06324A; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; min-height: 44px">
+    <svg width="38" height="38" viewBox="0 0 140 140" aria-hidden="true"><rect width="140" height="140" rx="32" fill="#0E7C86"></rect><g transform="rotate(-10 70 70)"><path d="M62 32H80C114 32 114 84 80 84H62" fill="none" stroke="#FF7A5C" stroke-width="18"></path><rect x="34" y="22" width="32" height="98" rx="5" fill="#FFF6E5"></rect><path d="M34 40H50M34 62H44M34 84H50M34 106H44" stroke="#0A4F78" stroke-width="5"></path></g></svg>
+    PixelPica
+  </a>
+  <nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-weight: 500">
+    <a href="help.html" style="text-decoration: none; color: #06324A; padding: 10px 0">Help</a>
+    <a class="btn" href="download.html" style="text-decoration: none; background: #06324A; color: #FFF6E5; padding: 11px 20px; border-radius: 999px">Download</a>
+  </nav>
+</header>
+</div>
+
+<div style="position: relative; overflow: hidden; background: linear-gradient(135deg, #16C7B7 0%, #0E7C86 22%, #0A4F78 100%); color: #FFF6E5">
+<div aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; pointer-events: none">
+  <div class="rule" style="top: 0; bottom: 0; left: 0; width: 100px; overflow: hidden"><div class="vticks"></div></div>
+  <div class="rule" style="left: -80px; right: -80px; bottom: 0; height: 150px; overflow: hidden"><div class="ticks back"></div></div>
+</div>
+<section style="position: relative; max-width: 1120px; margin: 0 auto; padding: 56px 24px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px">
+  <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 68px; line-height: 1.05; letter-spacing: -0.02em; max-width: 880px; text-wrap: balance">Measure your screen in real inches</h1>
+  <p style="margin: 0; font-family: 'Patrick Hand', 'Comic Sans MS', cursive; font-style: normal; font-weight: 700; font-size: 26px; line-height: 1.3; max-width: 660px; color: #FFF6E5">PixelPica is a menu bar ruler for Mac. Calibrate with a credit card, then measure anything on screen, set guides and check PDF bleed.</p>
+  <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px">
+    <a class="btn" href="download.html" style="text-decoration: none; background: #FF7A5C; color: #06324A; font-weight: 600; padding: 15px 30px; border-radius: 999px">Download for Mac</a>
+  </div>
+  <p style="margin: 0; font-size: 14px; font-weight: 700; color: #FFF6E5">Version 1.0<br>macOS 14 (Sonoma) and Newer</p>
+</section>
+
+<section style="position: relative; max-width: 1120px; margin: 0 auto; padding: 0 24px 80px">
+  <div style="max-width: 920px; margin: 0 auto; filter: drop-shadow(0 28px 30px rgba(6,50,74,0.4))">
+  <div style="margin: 0 6%; background: #0B0B0D; border: 2px solid #3A3A40; border-bottom: 0; border-radius: 22px 22px 0 0; padding: 0 14px 18px">
+    <div aria-hidden="true" style="height: 24px; display: flex; align-items: center; justify-content: center"><span style="width: 7px; height: 7px; border-radius: 50%; background: #2B3A4A; box-shadow: 0 0 0 2px #1A1A1E"></span></div>
+    <svg viewBox="0 0 1000 480" width="100%" role="img" aria-label="Illustration of PixelPica measuring a business card layout, with a measured line, a box and a guide" style="display: block; font-family: Inter, sans-serif">
+      <defs>
+        <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2B1B6B"></stop><stop offset=".45" stop-color="#0A4F78"></stop><stop offset="1" stop-color="#16C7B7"></stop></linearGradient>
+        <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF7A5C" stop-opacity=".85"></stop><stop offset="1" stop-color="#FF7A5C" stop-opacity="0"></stop></radialGradient>
+        <clipPath id="screen"><rect width="1000" height="480" rx="14"></rect></clipPath>
+      </defs>
+      <g clip-path="url(#screen)">
+        <rect width="1000" height="480" fill="url(#wall)"></rect>
+        <circle cx="900" cy="90" r="300" fill="url(#glow)"></circle>
+        <path d="M0 330C190 250 330 440 560 380S860 250 1000 310V480H0Z" fill="#16C7B7" opacity=".28"></path>
+        <path d="M0 420C220 350 420 500 660 440S900 380 1000 405V480H0Z" fill="#06324A" opacity=".45"></path>
+        <rect width="1000" height="30" fill="#FFFFFF" opacity=".18"></rect>
+        <g fill="#FFFFFF"><circle cx="22" cy="15" r="6"></circle><rect x="42" y="11" width="54" height="8" rx="4"></rect><rect x="112" y="11" width="30" height="8" rx="4" opacity=".7"></rect><rect x="156" y="11" width="30" height="8" rx="4" opacity=".7"></rect><rect x="868" y="11" width="16" height="8" rx="4" opacity=".7"></rect><rect x="896" y="11" width="16" height="8" rx="4" opacity=".7"></rect><rect x="926" y="11" width="56" height="8" rx="4"></rect></g>
+      </g>
+      <rect x="196" y="64" width="608" height="348" rx="14" fill="#06142A" opacity=".35"></rect>
+      <rect x="190" y="54" width="620" height="352" rx="12" fill="#E9EEF1"></rect>
+      <path d="M190 88V66a12 12 0 0 1 12-12H798a12 12 0 0 1 12 12V88Z" fill="#FFFFFF"></path>
+      <circle cx="210" cy="71" r="5.5" fill="#FF5F57"></circle><circle cx="228" cy="71" r="5.5" fill="#FEBC2E"></circle><circle cx="246" cy="71" r="5.5" fill="#28C840"></circle>
+      <rect x="440" y="67" width="120" height="8" rx="4" fill="#C9D4D8"></rect>
+      <rect x="250" y="110" width="500" height="286" fill="#FFFFFF" stroke="#C9D4D8"></rect>
+      <g transform="translate(290 150) scale(0.52857)"><rect width="140" height="140" rx="32" fill="#0E7C86"></rect><g transform="rotate(-10 70 70)"><path d="M62 32H80C114 32 114 84 80 84H62" fill="none" stroke="#FF7A5C" stroke-width="18"></path><rect x="34" y="22" width="32" height="98" rx="5" fill="#FFF6E5"></rect><path d="M34 40H50M34 62H44M34 84H50M34 106H44" stroke="#0A4F78" stroke-width="5"></path></g></g>
+      <rect x="290" y="262" width="260" height="22" rx="4" fill="#06324A"></rect><rect x="290" y="298" width="180" height="14" rx="4" fill="#9DB0B6"></rect><rect x="290" y="324" width="220" height="14" rx="4" fill="#9DB0B6"></rect>
+      <path d="M180 0M620 34V480" stroke="#16C7B7" stroke-width="2"></path>
+      <path d="M250 428H750" stroke="#FF7A5C" stroke-width="3"></path><circle cx="250" cy="428" r="6" fill="#FF7A5C"></circle><circle cx="750" cy="428" r="6" fill="#FF7A5C"></circle>
+      <rect x="445" y="414" width="110" height="30" rx="8" fill="#06324A"></rect><text x="500" y="434" text-anchor="middle" font-size="15" font-weight="600" fill="#FFF6E5">3.500 in</text>
+      <rect x="290" y="150" width="74" height="74" fill="none" stroke="#FF7A5C" stroke-width="3"></rect>
+      <rect x="376" y="140" width="156" height="30" rx="8" fill="#06324A"></rect><text x="454" y="160" text-anchor="middle" font-size="15" font-weight="600" fill="#FFF6E5">0.518 × 0.518 in</text>
+    </svg>
+  </div>
+  <div aria-hidden="true" style="position: relative; height: 22px; background: linear-gradient(180deg, #3A3A40 0%, #17171A 45%, #050506 100%); border-radius: 3px 3px 18px 18px"><div style="position: absolute; top: 0; left: 50%; width: 140px; margin-left: -70px; height: 9px; background: #050506; border-radius: 0 0 10px 10px"></div></div>
+  </div>
+</section><section id="features" style="scroll-margin-top: 80px; background: #FFF6E5; padding: 80px 24px; color: rgb(6, 50, 74)">
+  <div style="max-width: 1072px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+    <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 42px; line-height: 1.15">Built for <span style="font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; color: #C2185B">print</span> and screen work</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px">
+      <div style="background: #5B3FD9; color: #FFFFFF; transform: rotate(-1deg); box-shadow: 0 14px 28px rgba(6,50,74,0.18); border-radius: 18px; padding: 28px"><h3 style="margin: 0 0 8px; font-size: 20px">Two points or a box</h3><p style="margin: 0; color: #FFFFFF">Click twice to measure a distance, or drag to measure width and height. Nudge any point with the arrow keys.</p></div>
+      <div style="background: #FF7A5C; color: #06324A; transform: rotate(1deg); box-shadow: 0 14px 28px rgba(6,50,74,0.18); border-radius: 18px; padding: 28px"><h3 style="margin: 0 0 8px; font-size: 20px">Real physical size</h3><p style="margin: 0; color: #06324A">Calibrate each display with a credit card. Enter a zoom level, or set the scale from a length you already know.</p></div>
+      <div style="background: #FFC93C; color: #06324A; transform: rotate(-1deg); box-shadow: 0 14px 28px rgba(6,50,74,0.18); border-radius: 18px; padding: 28px"><h3 style="margin: 0 0 8px; font-size: 20px">Guides that stay put</h3><p style="margin: 0; color: #06324A">Keep your guides floating over other apps while you click and type right through them.</p></div>
+      <div style="background: #06324A; color: #FFF6E5; transform: rotate(1deg); box-shadow: 0 14px 28px rgba(6,50,74,0.18); border-radius: 18px; padding: 28px"><h3 style="margin: 0 0 8px; font-size: 20px">Your own grids</h3><p style="margin: 0; color: #FFF6E5">Save spacing presets in inches, choose the opacity and switch the grid on with a shortcut.</p></div>
+      <div style="background: #C2185B; color: #FFFFFF; transform: rotate(-1deg); box-shadow: 0 14px 28px rgba(6,50,74,0.18); border-radius: 18px; padding: 28px"><h3 style="margin: 0 0 8px; font-size: 20px">Magnifier on demand</h3><p style="margin: 0; color: #FFFFFF">Hold Z for a close-up while placing a point. Let go and it disappears.</p></div>
+      <div style="background: #16C7B7; color: #06324A; transform: rotate(1deg); box-shadow: 0 14px 28px rgba(6,50,74,0.18); border-radius: 18px; padding: 28px"><h3 style="margin: 0 0 8px; font-size: 20px">Saved as you go</h3><p style="margin: 0; color: #06324A">Measurements and guides are still there after you quit and reopen.</p></div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+
+
+<section style="max-width: 1072px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; gap: 24px">
+  <div style="flex: 1 1 420px; background: #5B3FD9; color: #FFF6E5; border-radius: 24px; padding: 40px">
+    <h2 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 30px; line-height: 1.2; font-weight: 400">PDF bleed check (BETA)</h2>
+    <p style="margin: 0; color: #FFFFFF">Open a PDF to check each edge against the bleed you require, and see where artwork falls short. Confirm important jobs in your usual preflight.</p>
+  </div>
+  <div style="flex: 1 1 420px; background: #FFC93C; color: #06324A; border-radius: 24px; padding: 40px">
+    <h2 style="margin: 0 0 12px; font-family: 'Space Grotesk', sans-serif; font-size: 30px; line-height: 1.2">Ready for AI agents (BETA)</h2>
+    <p style="margin: 0">A built-in connection lets an agent take a screenshot, measure and check bleed, without handing it control of your mouse and keyboard.</p>
+  </div>
+</section>
+
+<footer style="background: #06324A; color: #C5D6DA; padding: 48px 24px 32px; font-size: 14px">
+  <section style="box-sizing: border-box; max-width: 832px; margin: 0 auto; background: #5B3FD9; color: #FFF6E5; border-radius: 22px; padding: 36px">
+    <h2 style="margin: 0 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Get version updates by email</h2>
+    <p style="margin: 0 0 18px; font-size: 16px; color: #FFFFFF">New versions and important information only. No marketing messages.</p>
+    <form action="https://formsubmit.co/masonite85@gmail.com" method="POST" style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px">
+      <label style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 14px">Email address
+        <input type="hidden" name="_subject" value="PixelPica Notification"><input type="text" name="_honey" tabindex="-1" aria-hidden="true" style="display:none"><input type="email" name="email" required autocomplete="email" placeholder="you@example.com" style="box-sizing: border-box; width: 100%; min-height: 48px; padding: 0 18px; border: 2px solid #FFFFFF; border-radius: 999px; background: #FFFFFF; color: #06324A; font: 400 16px Inter, sans-serif">
+      </label>
+      <button class="btn" type="submit" style="min-height: 48px; padding: 0 28px; border: 0; border-radius: 999px; background: #FF7A5C; color: #06324A; font: 600 16px Inter, sans-serif; cursor: pointer">Send me updates</button>
+    </form>
+    <p style="margin: 14px 0 0; font-size: 13px; color: #FFFFFF">Your email is sent to us through FormSubmit and used only for these messages. You can unsubscribe at any time.</p>
+  </section>
+</footer>
+</div>
+</body>
+</html>
